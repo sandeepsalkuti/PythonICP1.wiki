@@ -16,7 +16,7 @@ Major differences between Python2 and Python3 are:
 
 ### 2. i)Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
 Solution:
-In this task take user input for sample "python" and delete any two characters for example I deleted starting two characters by using slice operation and at the end reversed the final string.I have attached sample screenshot below.
+In this task take user input for sample "python" and delete any two characters for example I deleted starting two characters by using slice operation and at the end reversed the final string using slice operation like start at end of string and end at position 0 like moving one step backwards.I have attached sample screenshot below.
 ![](https://github.com/sandeepsalkuti/PythonICP1/blob/master/screenshots/q2.JPG)
 
 ### ii)Take two numbers from user and perform arithmetic operations on them.
